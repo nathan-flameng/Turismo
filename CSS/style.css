@@ -1,6 +1,10 @@
 
 @import url("https://fonts.googleapis.com/css?family=Lora:400,700|Roboto:300,400,700");
 
+/* =========================
+   BASE
+   ========================= */
+
 body {
   font-family: 'Lora', serif;
   font-size: 18px;
@@ -18,11 +22,12 @@ a {
 }
 
 /* =========================
-   CONTAINER
+   CONTAINER (RESPONSIVE FIX)
    ========================= */
 
 .container {
-  width: 900px;
+  width: 90%;
+  max-width: 900px;
   margin: 40px auto;
 }
 
@@ -38,17 +43,15 @@ a {
   text-align: center;
 }
 
-/* TITRES EN NOIR (TA DEMANDE) */
-
 .banner h1 {
   color: white;
-  font-weight: 700; /* Turismo en gras */
+  font-weight: 700;
   margin-bottom: 10px;
 }
 
 .banner h2 {
   color: white;
-  opacity: 0.7;
+  opacity: 0.8;
 }
 
 /* =========================
@@ -65,37 +68,51 @@ a {
 }
 
 /* =========================
-   CARDS (VOITURES)
+   CARDS (VOITURES FIX)
    ========================= */
 
 .cards {
   display: flex;
   flex-wrap: wrap;
   gap: 20px;
+  justify-content: center;
 }
 
+/* CARD PLUS PETITE + PROPRE */
 .card {
   background: white;
-  width: 260px;
+  width: 220px;         /* 👈 réduit taille */
+  max-width: 260px;
   padding: 10px;
   border-radius: 4px;
   box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  flex-grow: 1;
+  transition: transform 0.2s ease;
 }
 
+/* IMAGE VOITURE */
 .card img {
   width: 100%;
-  height: 140px;
+  height: 120px;        /* 👈 réduit hauteur */
   object-fit: cover;
   border-radius: 4px;
 }
 
+/* TEXTE */
 .card h3 {
   margin: 10px 0 5px;
+  font-size: 16px;
 }
 
 .card p {
   margin: 0;
   color: gray;
+  font-size: 14px;
+}
+
+/* HOVER PROPRE */
+.card:hover {
+  transform: scale(1.03);
 }
 
 /* =========================
